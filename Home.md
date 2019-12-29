@@ -1,1 +1,5 @@
-Welcome to the koala wiki!
+# koala
+
+[![Build Statue](./img/default.png)](http://koala.mkzilla.com)
+
+
